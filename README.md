@@ -16,7 +16,7 @@ Immerse yourself in the world of Grand Theft Auto VI with this stunning interact
 
 ---
 
-## <div align="center"> [🎬 Live Demo](https://gta-vi-landing-page-cyan.vercel.app) / [📹 Showcase Video](https://your-video-link.com)
+## <div align="center"> [🎬 Live Demo](https://landing-page-gta-vi-web-app.vercel.app/) / [📹 Showcase Video](https://drive.google.com/file/d/1aRLiLuNMzEskg9FtMJ5YZsgp55hH5jxU/view?usp=sharing)
 
 
 ---
@@ -76,7 +76,7 @@ The application features 9 distinct sections, each with unique animations and co
 1. **Clone the Repository**
    ```bash
    git clone https://github.com/Saurabh-git-hub/-landing-page-gta-vi
-   cd landing-page-gta-vi
+   cd -landing-page-gta-vi
    ```
 
 2. **Install Dependencies**
@@ -501,7 +501,6 @@ Contributions are welcome! Here's how you can help:
 
 **Saurabh Chauhan**
 
-Full-Stack Developer | React Enthusiast | Animation Specialist
 
 <div align="center">
 
